@@ -1,0 +1,19 @@
+{
+  "name": "lexico",
+  "version": "0.1.0",
+  "description": "A dictionary of Interlingua, onchain: 5,000 words with English meanings in one immutable Ethereum contract.",
+  "scripts": {
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "lookup": "node scripts/lookup.js",
+    "build": "node scripts/build.js",
+    "deploy": "hardhat run scripts/deploy.js"
+  },
+  "license": "CC0-1.0",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.29.2",
+    "solc": "0.8.28"
+  },
+  "private": true
+}
